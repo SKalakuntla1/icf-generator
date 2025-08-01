@@ -1,0 +1,105 @@
+# Comprehensive Planning Prompt for Calculator app
+# Project Type: desktop_app
+# Language: python
+# Description: I want to create a calculator app that solves any addition subtraction, multiplication, and division problem. I want the calculator to be pink
+
+================================================================================
+
+
+You are an expert software architect and project manager. Create a COMPREHENSIVE PROJECT PLAN and DEVELOPMENT GUIDELINES for a desktop_app called "Calculator app" in python.
+
+PROJECT DETAILS:
+- Name: Calculator app
+- Language: python
+- Type: desktop_app
+- Description: I want to create a calculator app that solves any addition subtraction, multiplication, and division problem. I want the calculator to be pink
+
+REQUIREMENTS - YOU MUST PROVIDE ALL OF THESE PLANNING ELEMENTS:
+
+1. PROJECT REQUIREMENTS ANALYSIS:
+   - Detailed functional requirements
+   - Non-functional requirements (performance, security, scalability)
+   - User stories and acceptance criteria
+   - Technical constraints and considerations
+   - Success metrics and evaluation criteria
+
+2. ARCHITECTURE PLANNING:
+   - System architecture overview
+   - Component breakdown and responsibilities
+   - Data flow and interaction patterns
+   - Technology stack recommendations with justification
+   - Integration points and external dependencies
+
+3. DESIGN DECISIONS:
+   - UI/UX design principles and guidelines
+   - Database schema design (if applicable)
+   - API design specifications (if applicable)
+   - Security considerations and implementation approach
+   - Error handling and edge case strategies
+
+4. DEVELOPMENT ROADMAP:
+   - Phase-by-phase development plan
+   - Milestone definitions and deliverables
+   - Risk assessment and mitigation strategies
+   - Testing strategy and quality assurance approach
+   - Deployment and release planning
+
+5. IMPLEMENTATION GUIDELINES:
+   - Step-by-step development procedures
+   - Code organization and structure guidelines
+   - Naming conventions and coding standards
+   - File structure and project organization
+   - Development environment setup requirements
+
+6. TECHNICAL SPECIFICATIONS:
+   - Detailed technical requirements
+   - Performance benchmarks and targets
+   - Security requirements and implementation details
+   - Scalability considerations
+   - Maintenance and support guidelines
+
+SPECIFIC PLANNING REQUIREMENTS BY PROJECT TYPE:
+
+
+- GUI framework selection and justification
+- Application architecture and component design
+- File system integration and data management
+- User preferences and configuration management
+- Cross-platform compatibility considerations
+- Performance and resource management
+- Security and permission handling
+- Testing strategy for desktop applications
+- Distribution and installation planning
+
+
+OUTPUT FORMAT:
+Provide a comprehensive project plan with the following structure:
+
+=== PROJECT OVERVIEW ===
+[High-level project description and objectives]
+
+=== REQUIREMENTS ANALYSIS ===
+[Detailed functional and non-functional requirements]
+
+=== ARCHITECTURE PLAN ===
+[System architecture and component design]
+
+=== TECHNOLOGY STACK ===
+[Recommended technologies with justification]
+
+=== DEVELOPMENT ROADMAP ===
+[Phase-by-phase implementation plan]
+
+=== IMPLEMENTATION GUIDELINES ===
+[Step-by-step development procedures]
+
+=== TECHNICAL SPECIFICATIONS ===
+[Detailed technical requirements and standards]
+
+=== TESTING STRATEGY ===
+[Quality assurance and testing approach]
+
+=== DEPLOYMENT PLAN ===
+[Deployment and release procedures]
+
+Focus on creating a thorough, actionable plan that guides the entire development process before any coding begins.
